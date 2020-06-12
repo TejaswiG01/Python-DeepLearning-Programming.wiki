@@ -51,5 +51,5 @@ Python3.7
 ![](https://github.com/TejaswiG01/Python-DeepLearning-Progrmming/blob/master/ICP2/Screenshots/wordcount-output.png)
 
 ## YouTube Video:
-https://youtu.be/7YgN0OPuQ3Y
+https://youtu.be/VkOcSEIAq1Y
 
