@@ -19,9 +19,9 @@ Python3.7
   * **Create the instances of Fulltime Employee class and Employee class and call their member functions.**
 
 **Code:**
-* In this program, first we take created a data member 'countEmployees' to count the number of employees in the class Employee.
+* In this program, first we created a data member 'countEmployees' to count the number of employees in the class Employee.
 * Then created a constructor to initialize name, family, salary and department.
-* Created a function in class Employees to find the average salaries of employees (avgsalary).
+* Created a function in class Employee to find the average salaries of employees (avgsalary).
 * To depict inheritance, we created a class FulltimeEmployee that extends Employee and this class inherits all the properties of the superclass.
 * Finally we created instances of both the classes to call their member functions
  
@@ -40,7 +40,7 @@ Python3.7
 * **Save all the links in the file**
 
 **Code:**
-* In this program, we firstly extracted the wiki page using request.get and then parsed the contents of the wiki page using Beautiful Soup Package
+* In this program, we firstly extracted the wiki page using request.get() and then parsed the contents of the wiki page using Beautiful Soup Package
 * We then used data.find_all() function to get all the 'a' tags and iterated over them to get the href of the link.
 * Then saved the output to a text file
 
@@ -50,7 +50,7 @@ Python3.7
 
 ![](https://github.com/TejaswiG01/Python-DeepLearning-Progrmming/blob/master/ICP3/Screenshots/op2.PNG)
 
-### Problem 3: Using NumPy create random vector of size 20 having only floatin the range 1-20. Then reshape the array to 4 by 5 Then replace the max in each row by 0(axis=1)
+### Problem 3: Using NumPy create random vector of size 20 having only floatin the range 1-20. Then reshape the array to 4 by 5 and replace the max in each row by 0(axis=1)
 
 **Code:**
 * Initially in this program, we created a list array and used the random.uniform() method to initialize the array with random float values in the range 1 to 20.
