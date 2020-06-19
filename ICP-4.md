@@ -37,7 +37,7 @@ Python3.7
 
 ![](https://github.com/TejaswiG01/Python-DeepLearning-Progrmming/blob/master/ICP4/Screenshots/naive_output.PNG)
 
-### Problem 3: Implement linear SVM method using scikit library Use the same dataset above. Use train_test_split to create training and testing part. Evaluate the model on testing part using score.
+### Program 3: Implement linear SVM method using scikit library Use the same dataset above. Use train_test_split to create training and testing part. Evaluate the model on testing part using score.
 
 **Code:**
 * This is almost similar to the previous program but the only difference is that we import SVC instead of GaussianNB packages in the program.
