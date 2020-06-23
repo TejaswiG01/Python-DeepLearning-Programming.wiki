@@ -1,4 +1,4 @@
-# Machine Learning with Scikit-Learn
+# Regression Models
 ## Objective:
 The goal of this ICP is to understand the Regression Models and to work with following techniques:
 1) Linear Regression
