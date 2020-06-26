@@ -43,4 +43,11 @@ From the graph, we can see that k=3 is optimal. So we then apply Kmeans by takin
 
 ![](https://github.com/TejaswiG01/Python-DeepLearning-Progrmming/blob/master/ICP6/Screenshots/7.PNG)
 
+Next we apply PCA (Principle Component Analysis) to the scaled data which is an orthogonal transformation that reduces from 18 to 3 dimensions.
+
+![](https://github.com/TejaswiG01/Python-DeepLearning-Progrmming/blob/master/ICP6/Screenshots/8.PNG)
+
+Now we perform Kmeans on the PCA data and find the Silhouette score. We plot the graph for Scaling+PCA+Kmeans clustering. When compare we see observe that the score decreases.
+
+
 
