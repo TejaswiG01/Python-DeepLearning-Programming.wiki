@@ -25,7 +25,7 @@ Python3.7
 
 ![](https://github.com/TejaswiG01/Python-DeepLearning-Progrmming/blob/master/DL_ICP2/Screenshots/1b_output.PNG)
 
-### Program 2: Plot one of the images in the test data, and then do inferencing to check what isthe prediction of the model on that single image in the test data.
+### Program 2: Plot one of the images in the test data, and then do inferencing to check what is the prediction of the model on that single image in the test data.
 
 **Code:**
 
