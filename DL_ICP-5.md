@@ -1,4 +1,4 @@
-# Sentimental Analysis using LSTM
+# Sentimental Analysis using LSTM Network
 ## Objective:
 The goal of this ICP is to get a a basic understanding of the working of LSTM and different types of RNN and perform Sentimental Analysis for the given source code.
 
